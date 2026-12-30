@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://jxchan514.github.io/academic-homepage/jiaxian-chen.jpg">
   <link rel="canonical" href="https://jxchan514.github.io/academic-homepage/">
   <link rel="icon" type="image/svg+xml" href="mark.svg">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script src="script.js?v=2" defer></script>
 </head>
 <body id="top">
@@ -27,12 +27,13 @@
 
   <header class="masthead">
     <div class="header-inner wrapper">
-      <a class="signature" href="#top" aria-label="Jiaxian Chen"><span>J. Chen</span><img src="mark.svg" width="25" height="25" alt=""></a>
+      <a class="home" href="#top"><span lang="en">Homepage</span><span lang="zh">主页</span></a>
       <nav id="navigation" aria-label="Sections">
-        <a href="#about" aria-current="location"><span lang="en">About</span><span lang="zh">简介</span></a>
-        <a href="#publications"><span lang="en">Publication</span><span lang="zh">论文</span></a>
-        <a href="#education"><span lang="en">Background</span><span lang="zh">教育与经历</span></a>
-        <a href="#honors"><span lang="en">Honors</span><span lang="zh">荣誉</span></a>
+        <a href="#about" aria-current="location"><span lang="en">About Me</span><span lang="zh">个人简介</span></a>
+        <a href="#research"><span lang="en">Research</span><span lang="zh">研究方向</span></a>
+        <a href="#publications"><span lang="en">Publications</span><span lang="zh">论文</span></a>
+        <a href="#honors"><span lang="en">Honors and Awards</span><span lang="zh">荣誉与奖励</span></a>
+        <a href="#education"><span lang="en">Education</span><span lang="zh">教育经历</span></a>
       </nav>
       <button class="language" type="button" hidden><svg aria-hidden="true"><use href="#lang"/></svg><span id="language-name">中文</span></button>
       <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>
@@ -46,46 +47,58 @@
     <aside class="profile" aria-labelledby="name">
       <img class="portrait" src="jiaxian-chen.jpg" width="296" height="353" alt="Jiaxian Chen">
       <div class="profile-body">
-        <h1 id="name">Jiaxian Chen</h1>
-        <p class="han" lang="zh-Hans">陈稼先</p>
-        <p class="role"><span lang="en">Incoming Ph.D. Student</span><span lang="zh">准博士生</span></p>
-        <p class="affiliation"><span lang="en">Institute of Automation,<br>Chinese Academy of Sciences</span><span lang="zh">中国科学院自动化研究所</span></p>
+        <div class="names">
+          <h1 id="name">Jiaxian Chen</h1>
+          <span lang="zh-Hans">陈稼先</span>
+        </div>
+        <p lang="en">Incoming Ph.D. student at the Institute of Automation, Chinese Academy of Sciences</p>
+        <p lang="zh">中国科学院自动化研究所准博士生</p>
         <div class="contacts" id="contact">
-          <a href="mailto:mrxian123456@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg><span>mrxian123456@gmail.com</span></a>
+          <a href="mailto:mrxian123456@gmail.com" title="mrxian123456@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg><span lang="en">Email</span><span lang="zh">邮箱</span></a>
           <a href="https://github.com/jxChan514"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
         </div>
       </div>
     </aside>
 
     <main id="main">
-      <section id="about" aria-labelledby="about-title">
-        <h2 id="about-title"><span lang="en">About me</span><span lang="zh">个人简介</span></h2>
-        <p lang="en">I’m a final-year undergraduate in Electronic Science and Technology at <a href="https://www.nwpu.edu.cn/">Northwestern Polytechnical University</a>. I’ll be joining the <a href="https://www.ia.cas.cn/">Institute of Automation, Chinese Academy of Sciences</a> (CASIA) as a Ph.D. student.</p>
-        <p lang="zh">我是陈稼先，现就读于<a href="https://www.nwpu.edu.cn/">西北工业大学</a>电子科学与技术专业，大四在读，已推免至<a href="https://www.ia.cas.cn/">中国科学院自动化研究所</a>攻读博士学位。</p>
-        <p lang="en">I study how image quality affects the way vision-language models read tables, recognize formulas and follow the reading order of a page. My other research interests include reinforcement learning and on-policy distillation for language models.</p>
-        <p lang="zh">我研究图像质量如何影响视觉语言模型解析表格、识别公式和判断页面阅读顺序的能力。我也关注大语言模型后训练中的强化学习和在线蒸馏。</p>
+      <section id="about" aria-labelledby="name">
+        <p lang="en">I’m a final-year undergraduate in Electronic Science and Technology at <a href="https://www.nwpu.edu.cn/">Northwestern Polytechnical University</a>. I’ll be joining the <a href="https://www.ia.cas.cn/">Institute of Automation, Chinese Academy of Sciences (CASIA)</a> as a Ph.D. student. From February to August 2026, I was a research intern at CASIA’s State Key Laboratory of Multimodal Artificial Intelligence Systems.</p>
+        <p lang="zh">我是陈稼先，现就读于<a href="https://www.nwpu.edu.cn/">西北工业大学</a>电子科学与技术专业，大四在读，已推免至<a href="https://www.ia.cas.cn/">中国科学院自动化研究所</a>攻读博士学位。2026 年 2 月至 8 月，我在自动化所多模态人工智能系统全国重点实验室从事科研实习。</p>
+      </section>
+
+      <section id="research" aria-labelledby="research-title">
+        <h2 id="research-title"><span aria-hidden="true">🔎</span> <span lang="en">Research</span><span lang="zh">研究方向</span></h2>
+        <ul>
+          <li lang="en"><strong>Document understanding.</strong> I study how image quality affects a vision-language model’s ability to read tables, recognize formulas and follow the reading order of a page.</li>
+          <li lang="zh"><strong>文档理解。</strong>我研究图像质量如何影响视觉语言模型解析表格、识别公式和判断页面阅读顺序的能力。</li>
+          <li lang="en"><strong>Language model post-training.</strong> I’m interested in reinforcement learning and on-policy distillation for large language models.</li>
+          <li lang="zh"><strong>大语言模型后训练。</strong>我关注强化学习和在线蒸馏在大语言模型后训练中的应用。</li>
+        </ul>
       </section>
 
       <section id="publications" aria-labelledby="pub-title">
-        <h2 id="pub-title"><span lang="en">Publication</span><span lang="zh">代表论文</span></h2>
-        <h3 class="paper-title"><a href="https://arxiv.org/abs/2605.07492">How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean, Degraded, and Real-World Settings<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5m-12 0h12v12"/></svg></a></h3>
-      </section>
-
-      <section id="education" aria-labelledby="education-title">
-        <h2 id="education-title"><span lang="en">Education &amp; experience</span><span lang="zh">教育与科研经历</span></h2>
-        <ul class="timeline">
-          <li><div><h3><span lang="en">Institute of Automation, Chinese Academy of Sciences</span><span lang="zh">中国科学院自动化研究所</span></h3><p><span lang="en">Ph.D. program</span><span lang="zh">博士研究生</span></p></div><span class="date"><span lang="en">Incoming</span><span lang="zh">即将入学</span></span></li>
-          <li><div><h3><span lang="en">State Key Laboratory of Multimodal Artificial Intelligence Systems</span><span lang="zh">多模态人工智能系统全国重点实验室</span></h3><p><span lang="en">Research intern, CASIA</span><span lang="zh">科研实习生，中国科学院自动化研究所</span></p></div><span class="date"><span lang="en">Feb – Aug 2026</span><span lang="zh">2026.02 – 2026.08</span></span></li>
-          <li><div><h3><span lang="en">Northwestern Polytechnical University</span><span lang="zh">西北工业大学</span></h3><p><span lang="en">Undergraduate in Electronic Science and Technology</span><span lang="zh">电子科学与技术专业本科在读</span></p></div><span class="date"><span lang="en">Sep 2023 – Jun 2027 (expected)</span><span lang="zh">2023.09 – 2027.06（预计）</span></span></li>
+        <h2 id="pub-title"><span aria-hidden="true">📝</span> <span lang="en">Publications</span><span lang="zh">论文</span></h2>
+        <ul>
+          <li class="paper-title" lang="en-US"><a href="https://arxiv.org/abs/2605.07492">How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean, Degraded, and Real-World Settings</a></li>
         </ul>
       </section>
 
       <section id="honors" aria-labelledby="honors-title">
-        <h2 id="honors-title"><span lang="en">Selected honors</span><span lang="zh">部分荣誉</span></h2>
-        <ul class="awards">
-          <li><span lang="en">National Scholarship</span><span lang="zh">国家奖学金</span><span class="date">2024 – 2025</span></li>
-          <li><span lang="en">Honorable Mention, Mathematical Contest in Modeling</span><span lang="zh">美国大学生数学建模竞赛，荣誉奖</span><span class="date">2025, 2026</span></li>
-          <li><span lang="en">Second Prize, RoboCup China Open</span><span lang="zh">RoboCup 中国赛，全国二等奖</span><span class="date">2024</span></li>
+        <h2 id="honors-title"><span aria-hidden="true">🎖️</span> <span lang="en">Honors and Awards</span><span lang="zh">荣誉与奖励</span></h2>
+        <ul>
+          <li><em>2024–2025</em><span lang="en">, National Scholarship</span><span lang="zh">，国家奖学金</span></li>
+          <li><span lang="en"><em>2025, 2026</em>, Honorable Mention, Mathematical Contest in Modeling</span><span lang="zh"><em>2025、2026</em>，美国大学生数学建模竞赛荣誉奖</span></li>
+          <li><em>2024</em><span lang="en">, Second Prize, RoboCup China Open</span><span lang="zh">，RoboCup 中国赛全国二等奖</span></li>
+        </ul>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title"><span aria-hidden="true">📖</span> <span lang="en">Education</span><span lang="zh">教育经历</span></h2>
+        <ul>
+          <li lang="en"><em>Incoming</em>, Ph.D. student, Institute of Automation, Chinese Academy of Sciences</li>
+          <li lang="zh"><em>即将入学</em>，中国科学院自动化研究所，博士研究生</li>
+          <li lang="en"><em>Sep 2023 – Jun 2027 (expected)</em>, Undergraduate in Electronic Science and Technology, Northwestern Polytechnical University</li>
+          <li lang="zh"><em>2023.09 – 2027.06（预计）</em>，西北工业大学，电子科学与技术专业本科</li>
         </ul>
       </section>
       <footer><span>© Jiaxian Chen</span><a href="#top"><span lang="en">Back to top</span><span lang="zh">返回顶部</span> ↑</a></footer>
